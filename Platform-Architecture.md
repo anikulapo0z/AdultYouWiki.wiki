@@ -59,9 +59,3 @@
 - Play Game (`playGame(gameId)`)
 - Launch Linktree (`launchLinktree(link)`)
 - Chat with Wherecrow (`chatWithWherecrow(input)`)
-
-## 6. Systems Behavior (Observer Pattern Notes)
-- Observers announce without knowing listeners
-- Dynamic observer lists
-- Non-blocking UI thread
-- Lightweight notification system
